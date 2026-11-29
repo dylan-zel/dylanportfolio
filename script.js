@@ -243,16 +243,18 @@ const projectSheets = {
   "project-slot-1": {
     title: "Robotic Arm Carriage Attachment (WIP)",
     role: "Mechanical redesign for an industrial conveyor automation attachment",
-    image: "assets/xarm6-carriage.png",
-    images: ["assets/xarm6-carriage.png", "assets/xarm6-project.png"],
+    image: "assets/xarm-mounted.jpg",
+    images: ["assets/xarm-mounted.jpg", "assets/xarm-carriage-handheld.jpg", "assets/xarm6-carriage.png", "assets/xarm6-project.png"],
     media: [
+      { kind: "image", src: "assets/xarm-mounted.jpg" },
+      { kind: "video", title: "Design Render", src: "assets/xarm-v5-render.mp4" },
+      { kind: "image", src: "assets/xarm-carriage-handheld.jpg" },
       { kind: "image", src: "assets/xarm6-carriage.png" },
       { kind: "video", title: "Original Design 1", src: "assets/xarm-original-design-1.mp4" },
       { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" },
-      { kind: "image", src: "assets/xarm6-project.png" },
-      { kind: "video", title: "Design Iteration V5", src: "assets/xarm-v5.avi" }
+      { kind: "image", src: "assets/xarm6-project.png" }
     ],
-    description: "A variable-stiffness robotic arm carriage attachment redesigned for improved modularity, packaging, reliability, and future integration onto a factory robotic arm.",
+    description: "A variable-stiffness robotic arm carriage attachment redesigned for improved modularity, packaging, and reliability, now fitted onto a factory robotic arm and heading into assembly-line testing.",
     tools: ["Robotic Arm", "Mechanical Design", "Fusion 360", "PETG-CF", "Variable Stiffness", "Enclosure Design"],
     layout: "stacked",
     sections: [
@@ -260,20 +262,21 @@ const projectSheets = {
         text: "This project was part of the Human in the Loop (HILs) Lab, where I was tasked with redesigning and updating an existing robotic arm carriage attachment. The mechanism is positioned between the robotic arm and end-effector and provides an adjustable level of mechanical stiffness. By changing the distance between the magnets and the center carriage, the resistance of the mechanism can be modified, allowing the end-effector to respond differently to external forces. This variable-stiffness design is intended for applications such as conveyor-belt operations and other tasks requiring precise, controlled interaction with objects while maintaining a degree of mechanical compliance."
       },
       {
-        text: "As part of the redesign, my primary goals were to improve modularity, reliability, and overall packaging. The system was designed to allow additional components or features to be integrated in the future while also enclosing the belt, pulleys, motor, and wiring. The outer housing is 3D printed from PETG-CF, with an acrylic cover that provides visibility into the mechanism for inspection and maintenance. The motor and wiring are enclosed and routed internally, a bearing was added to support and stabilize the opposite axle, and the overall profile of the assembly was lowered to reduce bulk and create a more compact design. The next step for the project is to integrate the redesigned attachment onto the factory robotic arm and conduct extensive testing to evaluate its reliability, stiffness adjustment, and performance under repeated operating conditions."
+        text: "As part of the redesign, my primary goals were to improve modularity, reliability, and overall packaging. The system was designed to allow additional components or features to be integrated in the future while also enclosing the belt, pulleys, motor, and wiring. The outer housing is 3D printed from PETG-CF, with an acrylic cover that provides visibility into the mechanism for inspection and maintenance. The motor and wiring are enclosed and routed internally, a bearing was added to support and stabilize the opposite axle, and the overall profile of the assembly was lowered to reduce bulk and create a more compact design. The redesigned attachment has now been fitted onto the factory robotic arm between the arm and its gripper. The next step is testing it on the assembly line to evaluate its reliability, stiffness adjustment, and performance under repeated operating conditions."
       }
     ],
     extraMedia: [
+      { kind: "image", src: "assets/xarm-carriage-handheld.jpg" },
+      { kind: "video", title: "Design Render", src: "assets/xarm-v5-render.mp4" },
       { kind: "video", title: "Original Design 1", src: "assets/xarm-original-design-1.mp4" },
       { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" },
-      { kind: "image", src: "assets/xarm6-project.png" },
-      { kind: "video", title: "Design Iteration V5", src: "assets/xarm-v5.avi" }
+      { kind: "image", src: "assets/xarm6-project.png" }
     ],
     points: [
       "Redesigned a variable-stiffness carriage attachment for a robotic arm and end-effector system.",
       "Improved modularity, reliability, internal routing, and overall packaging.",
       "Enclosed the belt, pulleys, motor, and wiring inside a PETG-CF housing with an acrylic inspection cover.",
-      "Prepared the system for future robotic-arm integration and repeated reliability testing."
+      "Fitted the redesigned attachment onto the factory robotic arm; next up is testing on the assembly line."
     ]
   },
   "bright-electronics": {
