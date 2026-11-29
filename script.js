@@ -280,8 +280,8 @@ const projectSheets = {
   "bright-electronics": {
     title: "Bright Electronics Manufacturing Challenge",
     role: "Planning, Organization, and Mechanical Design",
-    image: "assets/bright-team-medals.jpg",
-    images: ["assets/bright-team-medals.jpg", "assets/bright-final-robot.jpg", "assets/bright-pcb.jpg", "assets/bright-kit-track.jpg", "assets/bright-smta-team.jpg"],
+    image: "assets/bright-award.jpg",
+    images: ["assets/bright-award.jpg", "assets/bright-teams.jpg", "assets/bright-track-run.jpg"],
     description: "A high-speed autonomous line-following robot for the Bright Electronics Manufacturing Challenge, focused on drivetrain packaging, mechanical design, and competition-ready manufacturing. Placed 2nd overall and won the People's Choice Award.",
     tools: ["SLA Printing", "Gearbox Design", "Mechanical Design", "Manufacturing Planning", "Team Organization"],
     layout: "stacked",
@@ -294,10 +294,8 @@ const projectSheets = {
       }
     ],
     extraMedia: [
-      { kind: "image", src: "assets/bright-final-robot.jpg" },
-      { kind: "image", src: "assets/bright-pcb.jpg" },
-      { kind: "image", src: "assets/bright-kit-track.jpg" },
-      { kind: "image", src: "assets/bright-smta-team.jpg" }
+      { kind: "image", src: "assets/bright-teams.jpg" },
+      { kind: "image", src: "assets/bright-track-run.jpg" }
     ],
     points: [
       "Responsible for project planning, organization, and mechanical design direction.",
