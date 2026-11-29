@@ -244,15 +244,14 @@ const projectSheets = {
     title: "Robotic Arm Carriage Attachment (WIP)",
     role: "Mechanical redesign for an industrial conveyor automation attachment",
     image: "assets/xarm-mounted-crop.jpg",
-    images: ["assets/xarm-mounted-crop.jpg", "assets/xarm-carriage-handheld.jpg", "assets/xarm6-carriage.png", "assets/xarm6-project.png"],
+    images: ["assets/xarm-mounted-crop.jpg", "assets/xarm-carriage-handheld.jpg", "assets/xarm6-carriage.png"],
     media: [
-      { kind: "video", title: "Compliance Arm Full Cycle", src: "assets/xarm-compliance-cycle.mp4" },
       { kind: "image", src: "assets/xarm-mounted-crop.jpg" },
+      { kind: "video", title: "Compliance Arm Full Cycle", src: "assets/xarm-compliance-cycle.mp4" },
       { kind: "image", src: "assets/xarm-carriage-handheld.jpg" },
       { kind: "image", src: "assets/xarm6-carriage.png" },
       { kind: "video", title: "Original Design 1", src: "assets/xarm-original-design-1.mp4" },
-      { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" },
-      { kind: "image", src: "assets/xarm6-project.png" }
+      { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" }
     ],
     description: "A variable-stiffness robotic arm carriage attachment redesigned for improved modularity, packaging, and reliability, now fitted onto a factory robotic arm and heading into assembly-line testing.",
     tools: ["Robotic Arm", "Mechanical Design", "Fusion 360", "PETG-CF", "Variable Stiffness", "Enclosure Design"],
@@ -269,8 +268,7 @@ const projectSheets = {
       { kind: "video", title: "Compliance Arm Full Cycle", src: "assets/xarm-compliance-cycle.mp4" },
       { kind: "image", src: "assets/xarm-carriage-handheld.jpg" },
       { kind: "video", title: "Original Design 1", src: "assets/xarm-original-design-1.mp4" },
-      { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" },
-      { kind: "image", src: "assets/xarm6-project.png" }
+      { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" }
     ],
     points: [
       "Redesigned a variable-stiffness carriage attachment for a robotic arm and end-effector system.",
