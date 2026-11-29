@@ -243,11 +243,11 @@ const projectSheets = {
   "project-slot-1": {
     title: "Robotic Arm Carriage Attachment (WIP)",
     role: "Mechanical redesign for an industrial conveyor automation attachment",
-    image: "assets/xarm-mounted.jpg",
-    images: ["assets/xarm-mounted.jpg", "assets/xarm-carriage-handheld.jpg", "assets/xarm6-carriage.png", "assets/xarm6-project.png"],
+    image: "assets/xarm-mounted-crop.jpg",
+    images: ["assets/xarm-mounted-crop.jpg", "assets/xarm-carriage-handheld.jpg", "assets/xarm6-carriage.png", "assets/xarm6-project.png"],
     media: [
-      { kind: "image", src: "assets/xarm-mounted.jpg" },
-      { kind: "video", title: "Design Render", src: "assets/xarm-v5-render.mp4" },
+      { kind: "video", title: "Compliance Arm Full Cycle", src: "assets/xarm-compliance-cycle.mp4" },
+      { kind: "image", src: "assets/xarm-mounted-crop.jpg" },
       { kind: "image", src: "assets/xarm-carriage-handheld.jpg" },
       { kind: "image", src: "assets/xarm6-carriage.png" },
       { kind: "video", title: "Original Design 1", src: "assets/xarm-original-design-1.mp4" },
@@ -266,8 +266,8 @@ const projectSheets = {
       }
     ],
     extraMedia: [
+      { kind: "video", title: "Compliance Arm Full Cycle", src: "assets/xarm-compliance-cycle.mp4" },
       { kind: "image", src: "assets/xarm-carriage-handheld.jpg" },
-      { kind: "video", title: "Design Render", src: "assets/xarm-v5-render.mp4" },
       { kind: "video", title: "Original Design 1", src: "assets/xarm-original-design-1.mp4" },
       { kind: "video", title: "Original Design 2", src: "assets/xarm-original-design-2.mp4" },
       { kind: "image", src: "assets/xarm6-project.png" }
