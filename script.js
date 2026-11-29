@@ -278,19 +278,19 @@ const projectSheets = {
     ]
   },
   "bright-electronics": {
-    title: "Bright Electronics Manufacturing Challenge (WIP)",
+    title: "Bright Electronics Manufacturing Challenge",
     role: "Planning, Organization, and Mechanical Design",
     image: "assets/bright-electronics-line-follower-clean.png",
     images: ["assets/bright-electronics-line-follower-clean.png", "assets/bright-electronics-gearbox.png"],
-    description: "A high-speed autonomous line-following robot for the Bright Electronics Manufacturing Challenge, focused on drivetrain packaging, mechanical design, and competition-ready manufacturing.",
+    description: "A high-speed autonomous line-following robot for the Bright Electronics Manufacturing Challenge, focused on drivetrain packaging, mechanical design, and competition-ready manufacturing. Placed 2nd overall and won the People's Choice Award.",
     tools: ["SLA Printing", "Gearbox Design", "Mechanical Design", "Manufacturing Planning", "Team Organization"],
     layout: "stacked",
     sections: [
       {
-        text: "This project focuses on the design and development of a high-speed autonomous line-following robot for the Bright Electronics Manufacturing Challenge. My role includes project planning, team organization, and leading the mechanical design and manufacturing of the robot."
+        text: "This project focuses on the design and development of a high-speed autonomous line-following robot for the Bright Electronics Manufacturing Challenge. My role included project planning, team organization, and leading the mechanical design and manufacturing of the robot."
       },
       {
-        text: "For the drivetrain, I designed a compact 8:1 planetary gearbox to increase the available wheel torque while maintaining a small and lightweight package. As a competition requirement, each team was constrained to the same motor, so replacing the gearbox with a more compact, lower-ratio design was important for giving our team an advantage. The gearbox components were manufactured using SLA 3D printing to achieve the precision and tolerances required for reliable gear operation. The mechanical design was developed around weight, packaging, manufacturability, and reliability constraints, with an emphasis on creating a competition-ready system that can be easily assembled, maintained, and iterated upon. We ended up placing 12th out of 40 teams and are hoping to continue our redesign and place even better next time."
+        text: "For the drivetrain, I designed a compact 8:1 planetary gearbox to increase the available wheel torque while maintaining a small and lightweight package. As a competition requirement, each team was constrained to the same motor, so replacing the gearbox with a more compact, lower-ratio design was important for giving our team an advantage. The gearbox components were manufactured using SLA 3D printing to achieve the precision and tolerances required for reliable gear operation. The mechanical design was developed around weight, packaging, manufacturability, and reliability constraints, with an emphasis on creating a competition-ready system that can be easily assembled, maintained, and iterated upon. We ended up placing 2nd overall and winning the People's Choice Award."
       }
     ],
     extraMedia: [
@@ -301,7 +301,8 @@ const projectSheets = {
       "Responsible for project planning, organization, and mechanical design direction.",
       "Designed a custom 1:8 planetary gearbox for the line follower robot drivetrain.",
       "Used SLA manufacturing processes to print precise gearbox components for compact packaging.",
-      "Balanced manufacturability, drivetrain constraints, and competition-focused reliability."
+      "Balanced manufacturability, drivetrain constraints, and competition-focused reliability.",
+      "Placed 2nd overall and won the People's Choice Award."
     ]
   },
   urc: {
