@@ -282,6 +282,12 @@ const projectSheets = {
     role: "Planning, Organization, and Mechanical Design",
     image: "assets/bright-award.jpg",
     images: ["assets/bright-award.jpg", "assets/bright-teams.jpg", "assets/bright-track-run.jpg"],
+    media: [
+      { kind: "video", title: "Competition Run", src: "assets/bright-run.mp4" },
+      { kind: "image", src: "assets/bright-award.jpg" },
+      { kind: "image", src: "assets/bright-teams.jpg" },
+      { kind: "image", src: "assets/bright-track-run.jpg" }
+    ],
     description: "A high-speed autonomous line-following robot for the Bright Electronics Manufacturing Challenge, focused on drivetrain packaging, mechanical design, and competition-ready manufacturing. Placed 2nd overall and won the People's Choice Award.",
     tools: ["SLA Printing", "Gearbox Design", "Mechanical Design", "Manufacturing Planning", "Team Organization"],
     layout: "stacked",
@@ -294,6 +300,7 @@ const projectSheets = {
       }
     ],
     extraMedia: [
+      { kind: "video", title: "Competition Run", src: "assets/bright-run.mp4" },
       { kind: "image", src: "assets/bright-teams.jpg" },
       { kind: "image", src: "assets/bright-track-run.jpg" }
     ],
